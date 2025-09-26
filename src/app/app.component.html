@@ -1,0 +1,14 @@
+<h1>AGREGAR TEXTO</h1>
+
+<input type="text" [(ngModel)]="texto" placeholder="Escribe algo">
+<button (click)="agregarTexto()">Agregar</button>
+
+<!-- Lista dinámica con botón eliminar -->
+<ul>
+  <li *ngFor="let item of lista; let i = index">
+    {{ item }}
+    <button (click)="eliminarTexto(i)">Eliminar</button>
+  </li>
+</ul>
+
+<router-outlet />
